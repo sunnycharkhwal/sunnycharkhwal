@@ -43,7 +43,7 @@
 identity:
   name:       "Sunny Charkhwal"
   role:       "Front-End Developer (React.js) & DevOps Engineer"
-  experience: "6+ years: front-end since 2020 · DevOps since 2024"
+  experience: "4+ years: front-end since 2020 · DevOps since 2022"
   location:   "New Delhi, India 🇮🇳"
   email:      "sunny.charkhwal@gmail.com"
   portfolio:  "https://sunnycharkhwal.app"
